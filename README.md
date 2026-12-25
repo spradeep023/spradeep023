@@ -1,0 +1,41 @@
+<div align="center">
+
+![Pradeep S — Final-year B.Tech AI & DS Student, Aspiring AWS Cloud Practitioner](profile-banner-black-red.png)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pradeep_S-DC1428?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep2302/)
+[![GitHub](https://img.shields.io/badge/GitHub-spradeep023-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023)
+
+</div>
+
+## About
+
+Final-year B.Tech student in **Artificial Intelligence & Data Science** at Meenakshi College of Engineering, Chennai. I have **Python fundamentals** and I am **learning AWS Cloud Practitioner** through hands-on labs, documented step by step and shared in public.
+
+## Featured AWS labs
+
+| Lab | Summary |
+|---|---|
+| **[Creation of EC2 Instance](https://github.com/spradeep023/creation-of-ec2-instance)** | Amazon Linux 2023 on `t3.micro` (Mumbai), EC2 Instance Connect, Linux practice — 21-page visual PDF |
+| **[Launching Windows Server on EC2](https://github.com/spradeep023/launching-windows-server-on-ec2)** | Windows Server 2025 on `t3.micro` (Mumbai), key pair, password decryption, RDP — 15-page visual PDF |
+
+> In every lab, sensitive data is hidden before sharing, access is restricted, and instances are terminated after practice to avoid unnecessary cost.
+
+## Skills
+
+**Cloud:** AWS Management Console · Amazon EC2 · AMIs · EBS · security groups · key pairs · EC2 Instance Connect · RDP
+
+**Programming:** Python fundamentals
+
+**Currently learning:** AWS Cloud Practitioner
+
+## Other projects
+
+- [Soil Nutrient Monitoring and Management](https://github.com/spradeep023/soil-nutrient-monitoring-and-management)
+
+---
+
+<div align="center">
+
+*Learning AWS Cloud Practitioner, one hands-on lab at a time.*
+
+</div>
