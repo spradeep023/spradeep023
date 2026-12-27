@@ -1,9 +1,9 @@
 <div align="center">
 
-![Pradeep S — Final-year B.Tech AI & DS Student, Aspiring AWS Cloud Practitioner](profile-banner-black-red.png)
+![Pradeep S — Final-year B.Tech AI & DS Student, Aspiring AWS Cloud Practitioner](profile-banner-navy-orange.png)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pradeep_S-DC1428?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep2302/)
-[![GitHub](https://img.shields.io/badge/GitHub-spradeep023-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pradeep_S-FF9900?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep2302/)
+[![GitHub](https://img.shields.io/badge/GitHub-spradeep023-0D1B30?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023)
 
 </div>
 
