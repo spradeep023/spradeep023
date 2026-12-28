@@ -17,12 +17,13 @@ Final-year B.Tech student in **Artificial Intelligence & Data Science** at Meena
 |---|---|
 | **[Creation of EC2 Instance](https://github.com/spradeep023/creation-of-ec2-instance)** | Amazon Linux 2023 on `t3.micro` (Mumbai), EC2 Instance Connect, Linux practice — 21-page visual PDF |
 | **[Launching Windows Server on EC2](https://github.com/spradeep023/launching-windows-server-on-ec2)** | Windows Server 2025 on `t3.micro` (Mumbai), key pair, password decryption, RDP — 15-page visual PDF |
+| **[Hosting a Password Generator Website on Amazon S3](https://github.com/spradeep023/hosting-password-generator-on-amazon-s3)** | S3 bucket in Mumbai, static website files uploaded, live page opened via object URL, clean-up — 21-page visual PDF |
 
-> In every lab, sensitive data is hidden before sharing, access is restricted, and instances are terminated after practice to avoid unnecessary cost.
+> In every lab, sensitive data is hidden before sharing, access is restricted, and lab resources are terminated or deleted after practice to avoid unnecessary cost.
 
 ## Skills
 
-**Cloud:** AWS Management Console · Amazon EC2 · AMIs · EBS · security groups · key pairs · EC2 Instance Connect · RDP
+**Cloud:** AWS Management Console · Amazon EC2 · Amazon S3 · AMIs · EBS · security groups · key pairs · EC2 Instance Connect · RDP · buckets and objects · Block Public Access · ACLs
 
 **Programming:** Python fundamentals
 
