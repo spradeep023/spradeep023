@@ -6,8 +6,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=FF9900&center=true&vCenter=true&width=760&height=45&lines=Aspiring+AWS+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Final+Year+B.Tech+AI+%26+DS+Student+%F0%9F%8E%93;Python+Fundamentals+%F0%9F%90%8D;Building+AWS+Hands-on+Labs+%F0%9F%9A%80" alt="Aspiring AWS Cloud Practitioner, Final Year B.Tech AI and DS Student, Python Fundamentals, Building AWS Hands-on Labs" />
 
-<img src="https://komarev.com/ghpvc/?username=spradeep023&label=Profile%20views&color=FF9900&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/spradeep023?label=Followers&style=social" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=spradeep023&label=Profile%20views&color=FF9900&style=flat&abbreviated=false" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/spradeep023?label=Followers&style=social&cacheSeconds=300" alt="GitHub followers" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pradeep_S-FF9900?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep2302/)
 [![GitHub](https://img.shields.io/badge/GitHub-spradeep023-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023)
