@@ -93,7 +93,7 @@ focus:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-FF9900?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep2302/)
-[![GitHub](https://img.shields.io/badge/GitHub-spradeep023-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023)
+[![GitHub](https://img.shields.io/badge/GitHub-spradeep023-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/spradeep023) [![Website](https://img.shields.io/badge/Website-spradeep023.github.io-FF9900?style=for-the-badge&logo=googlechrome&logoColor=white)](https://spradeep023.github.io/)
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random quote" />
 
